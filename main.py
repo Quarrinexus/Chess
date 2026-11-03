@@ -1,6 +1,10 @@
-import pygame
-import pieces
+import os
 from sys import exit
+
+import pygame
+
+import pieces
+
 
 class Board:
     white = (220, 220, 220)
@@ -12,7 +16,8 @@ class Board:
         #initialises necessary variables
         self.size = size
         self.screen = pygame.display.set_mode((size, size))
-        self.icon = pygame.image.load('chess.png')
+
+        self.icon = pygame.image.load(os.path.join(os.path.dirname(__file__), 'chess.png'))
         pygame.display.set_icon(self.icon)
         pygame.display.set_caption('Chess')
         self.clock = pygame.time.Clock()

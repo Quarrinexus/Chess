@@ -1,12 +1,15 @@
+import os
+
 import pygame
+
 
 class Pawn:
     def __init__(self, colour, coords, screensize):
         if colour == 'white':
-            self.image = pygame.image.load('White/pawn.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'White/pawn.png'))
             self.colour = 'White'
         else:
-            self.image = pygame.image.load('Black/pawn.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'Black/pawn.png'))
             self.colour = 'Black'
         self.name = "Pawn"
         self.image = pygame.transform.scale(self.image, (screensize/8, screensize/8))
@@ -75,10 +78,10 @@ class Pawn:
 class Knight:
     def __init__(self, colour, coords, screensize):
         if colour == 'white':
-            self.image = pygame.image.load('White/knight.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'White/knight.png'))
             self.colour = 'White'
         else:
-            self.image = pygame.image.load('Black/knight.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'Black/knight.png'))
             self.colour = 'Black'
         self.name = "Knight"
         self.image = pygame.transform.scale(self.image, (screensize/8, screensize/8))
@@ -122,10 +125,10 @@ class Knight:
 class Bishop:
     def __init__(self, colour, coords, screensize):
         if colour == 'white':
-            self.image = pygame.image.load('White/bishop.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'White/bishop.png'))
             self.colour = 'White'
         else:
-            self.image = pygame.image.load('Black/bishop.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'Black/bishop.png'))
             self.colour = 'Black'
         self.name = "Bishop"
         self.image = pygame.transform.scale(self.image, (screensize/8, screensize/8))
@@ -168,10 +171,10 @@ class Bishop:
 class Rook:
     def __init__(self, colour, coords, screensize):
         if colour == 'white':
-            self.image = pygame.image.load('White/rook.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'White/rook.png'))
             self.colour = 'White'
         else:
-            self.image = pygame.image.load('Black/rook.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'Black/rook.png'))
             self.colour = 'Black'
         self.name = "Rook"
         self.image = pygame.transform.scale(self.image, (screensize/8, screensize/8))
@@ -216,10 +219,10 @@ class Rook:
 class Queen:
     def __init__(self, colour, coords, screensize):
         if colour == 'white':
-            self.image = pygame.image.load('White/queen.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'White/queen.png'))
             self.colour = 'White'
         else:
-            self.image = pygame.image.load('Black/queen.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'Black/queen.png'))
             self.colour = 'Black'
         self.name = "Queen"
         self.image = pygame.transform.scale(self.image, (screensize/8, screensize/8))
@@ -285,10 +288,10 @@ class Queen:
 class King:
     def __init__(self, colour, coords, screensize):
         if colour == 'white':
-            self.image = pygame.image.load('White/king.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'White/king.png'))
             self.colour = 'White'
         else:
-            self.image = pygame.image.load('Black/king.png')
+            self.image = pygame.image.load(os.path.join(os.path.dirname(__file__), 'Black/king.png'))
             self.colour = 'Black'
         self.name = "King"
         self.image = pygame.transform.scale(self.image, (screensize/8, screensize/8))
